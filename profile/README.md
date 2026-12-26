@@ -18,7 +18,7 @@ helm install poweradmin-operator oci://ghcr.io/contentways/charts/poweradmin-ope
 ```
 
 ## Tech Stack
-Go · Kubernetes · Cloud Native · OpenSource
+Go · Kubernetes · OpenStack · Cloud Native · OpenSource
 
 ## Links
 - 📧 [github@contentways.org](mailto:github@contentways.org)
